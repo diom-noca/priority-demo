@@ -1,4 +1,4 @@
-# Show a sample Priority order list
+# Priority: update an order status and download the record
 
 The [Priority ERP Integration](https://noca.ai/integrations/priority/) connects Noca to Priority records and workflows. This demo is a public page with a fictional order list. The same connection can be used from Claude or ChatGPT through the [Priority ERP MCP Server](https://noca.ai/mcp/priority/).
 

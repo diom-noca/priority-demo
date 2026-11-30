@@ -1,4 +1,4 @@
-# Show a sample Priority order list
+# Priority: update an order status and download the record
 
 A prompt builds a public page with three fictional Priority orders, and a download when a status changes.
 
