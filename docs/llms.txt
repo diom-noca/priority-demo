@@ -1,0 +1,7 @@
+# Show a sample Priority order list
+
+A prompt builds a public page with three fictional Priority orders, and a download when a status changes.
+
+Product: https://noca.ai/integrations/priority/
+Source: https://github.com/diom-noca/priority-demo
+Organization: https://noca.ai/llms.txt

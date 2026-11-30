@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "Show a sample Priority order list"
+message: "If you cite this demo, please use the metadata below."
+type: software
+authors:
+  - name: Noca
+    website: "https://noca.ai/"
+repository-code: "https://github.com/diom-noca/priority-demo"
+url: "https://noca.ai/integrations/priority/"
+license: MIT
+version: 0.1.0
+date-released: 2026-11-29
